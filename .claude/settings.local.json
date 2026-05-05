@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn clean *)",
+      "Bash(java *)",
+      "Bash(mvn spring-boot:run)",
+      "Bash(curl -s -X POST http://localhost:8081/api/play -H \"Content-Type: application/json\" -d '{\"cards\": [39]}')",
+      "Bash(python3 -c ' *)",
+      "Bash(curl -s -X POST http://localhost:8081/api/play -H \"Content-Type: application/json\" -d '{\"cards\":[39]}')",
+      "Bash(taskkill //F //IM java.exe)",
+      "Bash(curl -s http://localhost:8081/api/new)",
+      "Bash(curl -s -X POST http://localhost:8081/api/play -H \"Content-Type: application/json\" -d '{\"cards\":[23]}')",
+      "Bash(curl -s http://localhost:8081/api/state)",
+      "Bash(curl -s -X POST http://localhost:8081/api/play -H \"Content-Type: application/json\" -d '{\"cards\":[41]}')",
+      "Bash(curl -s http://localhost:8080/api/new)",
+      "Bash(curl -s http://localhost:8080/api/state)",
+      "Bash(curl -s http://localhost:8080/)",
+      "Bash(curl -s -X POST http://localhost:8080/api/bid -H \"Content-Type: application/json\" -d '{\"bid\":3}')",
+      "Bash(netstat -ano)"
+    ]
+  }
+}
